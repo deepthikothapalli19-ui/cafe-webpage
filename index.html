@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        nav{
+            display: flex;
+            justify-content: space-between;
+            background-color:chocolate;
+            
+        }
+        .right{
+            display: flex;
+            font-size: 18px;
+
+        }
+        .left{
+            font-size: 40px;
+            font-weight: 900;
+            padding-top: 18px;
+            padding-left: 10px;
+        }
+        
+        ul{
+            list-style-type: none;
+            display: flex;
+            gap: 10px;
+        }
+        ul li a{
+            /* text-decoration: none; */
+            color: black;
+        }
+       button{
+            text-decoration: none;
+            border-radius: 10px;
+            padding-left: 30px;
+            padding-right: 30px;
+            padding-bottom: 10px;
+            padding-top: 10px;
+            font-size: 15px;
+            font-weight: 500px;
+        }
+        .hero-container{
+            display:flex;
+            padding: 10px 40px;
+        }
+        .image-box{
+            height: 250px;
+            width:250px;
+            
+        }
+       .card img{
+            height: 200px;
+            width:200px;
+            border-radius:10px;
+            transition: transform 0.5s ease;
+            
+        }
+        img:hover{
+            transform: scale(1.04);
+        }
+        .learn-btn{
+            background-color:chocolate;
+            color: aliceblue;
+            margin-top: 30px;
+            font-size: 20px;
+            padding: 9px 20px;
+            transition: background-color 0.5s;
+        }
+        .learn-btn:hover{
+            background-color:chocolate;
+        }
+.card{
+    border-radius: 10px;
+    border: solid 2px;
+    width: 220px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+
+}
+.card img{
+    padding-top: 10px;
+    padding-left: 3px;
+border-radius: 5px;
+               
+}
+.btn-container{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 10px;
+
+}
+.btn-container button{
+    padding: 20px 20px;
+    display: flex;
+    height: 5px;
+    align-items: center;
+}
+.cards-container{
+    display: flex;
+    gap:10px;
+    flex-wrap: wrap;
+    padding-left:80px ;
+}
+.flavour{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700px;
+    color: chocolate;
+    margin: 20px 0px;
+}
+.hr{
+    margin-top: 5px;
+    margin-bottom: 40px;
+}
+footer{
+    border:solid 2px;
+    display: flex;
+    justify-content: space-evenly;
+    height:150px ;
+    background-color: chocolate;
+    align-items: center;
+    margin: 20 0px;
+    margin-top: 10px;
+}
+.cards-container .card .btn-container button:hover{
+    transform: scale(1.04);
+}
+.learn-btn:hover{
+transform:scale(1.04) ;
+}
+.testmonial-1{
+    height: 120px;
+    width: 400px;
+    border:2px solid chocolate;
+   margin: auto;
+   border-radius: 10px;
+   padding-bottom: 10px;
+   margin-bottom: 25px;
+   padding-left: 16px;
+   padding-right: 10px;
+   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.testmonials{
+    margin: 40px 0px;
+
+}
+.text-text{
+text-align: center;
+margin-top: 30px;
+font-size: 40px;
+font-weight: 700;
+color: chocolate;
+}
+ footer img{
+    height: 50px;
+    width:50px;
+    margin-left: 20px;
+}
+.card,p{
+text-align: center;
+}
+.hero-right.img-box.img{
+    height: 250px;
+    width: 250px;
+}
+
+    </style>
+</head>
+<body>
+    <!-- navbar section -->
+    <nav>
+    <div class="left"> Vibe Cafe</div>
+    <div class="right"> 
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./About.html">About</a></li>
+             <button><a href="./login.html">Login</a></button>
+            <button><a href="./signup.html">Sign Up</a></button>
+           
+        
+    
+
+        </ul>
+    </div>
+    </nav>
+    <!-- hero section -->
+    <section>
+        <div class="hero-container">
+            <div class="hero-left">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, laborum doloremque ad dignissimos officia reprehenderit dolor sequi doloribus harum cum neque cumque eum dolorum consectetur ipsam praesentium voluptate? Ipsam, culpa!</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, laborum doloremque ad dignissimos officia reprehenderit dolor sequi doloribus harum cum neque cumque eum dolorum consectetur ipsam praesentium voluptate? Ipsam, culpa!</p>
+<button class="learn-btn">Learn more</button>
+            </div>
+            <div class="hero-right">
+                <div class="hero-img">
+                <img src="images/cafe.jpeg" alt="" height="250px" width="250px">
+            </div>
+</div>
+
+        </div>
+    </section>
+
+    <section>
+<p class="flavour">Flavours<p>
+    <hr>
+    
+<div class="cards-container">
+
+
+<div class="card">
+    <div>
+        <img src="images/cappuccino.jpeg"  alt="">
+    </div>
+    <p style="font-weight: 900;">Cappuccino</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.70</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/spiller-Coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">Spiller Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.100</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/cafe.jpeg"  alt="">
+    </div>
+    <p style="font-weight: 900;">NYC Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.150</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.120</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>;
+<div class="card">
+    <div>
+        <img src="images/cappuccino.jpeg"  alt="">
+    </div>
+    <p style="font-weight: 900;">Cappuccino</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.160</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/spiller-Coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">Spiller Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.170</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/NYC-Coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">NYC Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color: chocolate;">Rs.200</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.160</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/cappuccino.jpeg"  alt="">
+    </div>
+    <p style="font-weight: 900;">Cappuccino</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.160</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/spiller-Coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">SpillerCoffe</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.160</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/NYC-Coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">NYC Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.160</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+<div class="card">
+    <div>
+        <img src="images/coffee.webp"  alt="">
+    </div>
+    <p style="font-weight: 900;">Coffee</p>
+    <p>Lorem ipsum dolor sit amet </p>
+    <div class="btn-container">
+        <button style="background-color:chocolate;">Rs.160</button>
+        <button style="background-color: chocolate;">Buy now</button>
+    </div>
+</div>
+
+</div>
+    </section>
+    <p class="text-text">Testmonials</p>
+    <!-- testmonials section -->
+    <section>
+        <div class="testmonials">
+        <div class="testmonial-1">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deleniti dolore sequi soluta harum vel enim, exercitationem odit! Ut rerum, voluptate placeat optio nostrum amet doloribus sit tempore temporibus aut distinctio?</p>
+           <p style="text-align: right;"><em>-Deepthi</em></p> 
+        </div>
+                <div class="testmonial-1">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deleniti dolore sequi soluta harum vel enim, exercitationem odit! Ut rerum, voluptate placeat optio nostrum amet doloribus sit tempore temporibus aut distinctio?</p>
+           <p style="text-align: right;"><em>-Deepthi</em></p> 
+        </div>
+                <div class="testmonial-1">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deleniti dolore sequi soluta harum vel enim, exercitationem odit! Ut rerum, voluptate placeat optio nostrum amet doloribus sit tempore temporibus aut distinctio?</p>
+           <p style="text-align: right;"><em>-Deepthi</em></p> 
+        </div>
+        </div>
+    </section>
+    <section>
+        <!-- footer section -->
+<footer>
+        <div>
+            <div class="box-1">
+               
+                   <div>
+                       <a href="">
+                          <img src="images/2021_Facebook_icon.svg.webp" alt="">
+                       </a>
+                       <a href="">
+                         <img src="images/Instagram_logo.webp" alt="">
+                        </a>
+                        <a href="">
+                         <img src="images/YouTube_full-color_icon_(2017).svg.webp" alt="">
+                        </a>
+                        <a href="">
+                          <img src="images/Logo_of_Twitter.svg.png" alt="">
+                        </a>
+                    </div>
+               
+            </div>
+            </footer>
+    </section>
+</body>
+</html>
